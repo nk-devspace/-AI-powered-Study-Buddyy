@@ -1,0 +1,10 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "An interactive full-stack AI-powered study workspace with student diagnostic analytics, spaced-interval tutors, AI notes summarizing, and active voice search solvers powered by Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
